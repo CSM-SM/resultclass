@@ -1875,6 +1875,7 @@ tr[data-sdp] td:first-child, .nx-tot td:first-child { white-space: nowrap; }
 .geo-tabs { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin: 10px 0 12px; padding: 4px; background: #F3F5F7; border-radius: 12px; } .geo-tab { border: 0; background: transparent; padding: 8px 16px; border-radius: 9px; font: inherit; font-weight: 700; color: #5B6168; cursor: pointer; } .geo-tab.on { background: #fff; color: #0E8F7B; box-shadow: 0 1px 4px rgba(0,0,0,.12); } .geo-tabs small { margin-left: auto; padding-right: 8px; }
 .geo-acc { border: 1px solid #E7EBEE; border-radius: 12px; margin: 8px 0; background: #fff; } .geo-acc > summary { cursor: pointer; padding: 12px 14px; list-style: none; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; } .geo-acc > summary::-webkit-details-marker { display: none; } .geo-acc > summary::before { content: '▸'; color: #14C4A9; } .geo-acc[open] > summary::before { content: '▾'; } .geo-acc > summary span { color: #8B9096; font-size: 12px; } .geo-accb { padding: 0 12px 12px; } .geo-accb .bi-card { border: 0; box-shadow: none; padding: 6px 0; margin: 0 0 6px; background: transparent; } .geo-acc.one .geo-accb .bi-card > h3, .geo-acc.one .geo-accb .bi-card > .bi-ch > h3 { display: none; }
 @media (max-width: 700px) { .geo-tabs small { margin-left: 0; flex-basis: 100%; } }
+.as-aside { background: #14C4A9 !important; color: #fff !important; border-color: #14C4A9 !important; font-weight: 700; white-space: nowrap; } .as-aside:hover { background: #0FA88F !important; }
 .rv-h { margin: 12px 0 4px; font-size: 13.5px; color: #3B4046; }
 .rg-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 4px 0 12px; } .rg-dt { display: inline-flex; align-items: center; gap: 6px; } .rg-dt input { width: 140px; } @media (max-width: 700px) { .rg-dt { flex: 1 1 100%; } .rg-dt input { flex: 1 1 0; min-width: 0; width: auto; } .rg-info { margin-left: 0; } .rg-sel .bi-chip, .rg-bar .bi-chip { flex-shrink: 0; } } .rg-info { margin-left: auto; } .rg-sel { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 6px 0 10px; } .rg-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: middle; } .rg-lg { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 4px; font-size: 12px; color: #4B5258; } .rg-lg i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: middle; } .rg-line { height: 250px; width: 100%; }
 .st-chart { display: flex; align-items: flex-end; gap: 6px; height: 250px; padding: 8px 4px 0; overflow-x: auto; } .st-chart.wide { gap: 2px; } .st-col { flex: 1 0 22px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; } .st-bar { display: flex; flex-direction: column-reverse; width: 100%; border-radius: 4px 4px 0 0; overflow: hidden; min-height: 1px; } .st-bar i { display: block; width: 100%; } .st-x { font-size: 10px; color: #8B9096; text-align: center; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -9282,7 +9283,7 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
         + '<td>' + edCell('content', a.content, '미작성 · 직접 입력') + '</td>'
         + '<td>' + (it.isAuto ? '<span class="badge-auto">자동화</span>' + (when ? ' <small>' + esc(when) + '</small>' : '') + (a.perf === '기입됨' ? ' <small title="AI TF팀 성과측정 시트에 기입됨">📊</small>' : '') : '<span class="badge-manual">수동</span>') + (hrs > 0 ? '<div class="as-hrs">월 ' + auHours(hrs) + '시간 절감</div>' : '') + '</td>'
         + '<td>' + (a.assignee ? esc(a.assignee) : '<button type="button" class="rebuild-btn" data-setowner="' + esc(a.no) + '">담당자 지정</button>') + '</td>'
-        + '<td><div class="as-actions">' + (canView ? '<button type="button" class="rebuild-btn" data-viewprompt="' + esc(a.no) + '">프롬프트 보기</button>' : '') + '<button type="button" class="rebuild-btn" data-rebuild="' + esc(a.no) + '"' + (a.cardId && cardById(a.cardId) ? ' title="이 자산의 기능·입력값으로 빌더 열기"' : ' disabled title="연결된 기능이 없습니다"') + '>다시 만들기</button></div></td>'
+        + '<td><div class="as-actions"><button type="button" class="rebuild-btn as-aside" data-asideput="' + esc(a.no) + '" title="클릭하면 이 자산을 어사이드가 학습하는 프롬프트가 복사됩니다">내 Aside에 넣기</button>' + (canView ? '<button type="button" class="rebuild-btn" data-viewprompt="' + esc(a.no) + '">프롬프트 보기</button>' : '') + '<button type="button" class="rebuild-btn" data-rebuild="' + esc(a.no) + '"' + (a.cardId && cardById(a.cardId) ? ' title="이 자산의 기능·입력값으로 빌더 열기"' : ' disabled title="연결된 기능이 없습니다"') + '>다시 만들기</button></div></td>'
         + '<td><button type="button" class="asset-del-btn as-del" data-delasset="' + esc(a.no) + '" title="잘못 등록된 자산 삭제" aria-label="이 자산 삭제">🗑</button></td></tr>';
     };
     $('#assetBody').innerHTML = shown.map(function (t) {
@@ -9532,6 +9533,8 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
       if (rsb) { openResults(rsb.dataset.results); return; }
       const so = e.target.closest('[data-setowner]');
       if (so) { setOwner(so.dataset.setowner); return; }
+      const ap = e.target.closest('[data-asideput]');
+      if (ap) { putAssetToAside(ap.dataset.asideput); return; }
       const vp = e.target.closest('[data-viewprompt]');
       if (vp) { viewAssetPrompt(vp.dataset.viewprompt); return; }
       const rb = e.target.closest('[data-rebuild]');
@@ -10043,6 +10046,41 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
     }
     toast((isAuto && GAS_OK() ? '자산으로 등록했습니다. 성과측정 시트에 기입 중입니다.' : '자산으로 등록했습니다.') + (a.savedFields.asFeature ? ' 업무기능에도 추가되었습니다.' : ''), 'success');
     mnReset(); go('assets');
+  }
+  function assetAsidePrompt(a) {
+    let body = '';
+    if (a.savedFields && a.savedFields.manualPrompt) body = a.savedFields.manualPrompt;
+    else if (a.cardId && cardById(a.cardId)) { const card = cardById(a.cardId), v = Object.assign({}, a.savedFields || {}); delete v.assignee; try { body = typeof card.promptTemplate === 'function' ? card.promptTemplate(v) : commonPrompt(card, v); } catch (err) { body = ''; } }
+    const L = [];
+    L.push('[팀별 AI 자산 학습 요청] ' + a.no + ' ' + a.name);
+    L.push('라이브오랄스 사내 사이트(resultclass.co.kr)의 「팀별 AI 자산」에 등록된 업무 자산입니다. 아래 내용을 내 어사이드가 학습하고, 이후 같은 업무를 시키면 이 방식대로 처리해 주세요.');
+    L.push('');
+    L.push('■ 자산 정보');
+    L.push('- 자산명: ' + a.name + ' (' + a.no + ')');
+    L.push('- 유형: ' + (a.type || '확인 필요') + ' / 부서: ' + (a.dept || '확인 필요') + (a.assignee ? ' / 담당(문의): ' + a.assignee : ''));
+    if (a.content) L.push('- 내용: ' + a.content);
+    if (a.process) L.push('- 프로세스 요약: ' + a.process);
+    if (a.auto) L.push('- 구분: 자동화' + (a.autoSchedule ? ' (실행 주기: ' + a.autoSchedule + ')' : '') + ' — 자동 실행은 담당자의 어사이드에서만 돌아갑니다. 내 어사이드에는 요청할 때만 쓰는 방식으로 학습하세요(루틴을 임의로 만들지 마세요).');
+    const rs = (a.results || []).filter(function (r) { return r && /^https?:/.test(r.url); });
+    if (rs.length) L.push('- 참고 결과물: ' + rs.slice(0, 5).map(function (r) { return (r.label || r.name || '링크') + ' ' + r.url; }).join(' / '));
+    if (a.sample && /^https?:/.test(a.sample)) L.push('- 샘플: ' + a.sample);
+    L.push('');
+    L.push('■ 표준 프롬프트 (업무를 시킬 때 그대로 쓰는 형식)');
+    L.push(body ? body : '(등록된 프롬프트 없음 — 위 내용과 프로세스 요약을 기준으로 정리해서 쓰세요)');
+    L.push('');
+    L.push('■ 어사이드가 할 일');
+    L.push('1) 위 내용을 내 어사이드의 메모리(또는 상시 규칙/스킬 중 알맞은 곳)에 「' + a.name + '」 업무 방식으로 저장하세요. 저장할 위치와 내용을 한두 줄로 알려 주세요.');
+    L.push('2) 원가·급여·계약·협상 금액·개인정보는 저장하지 않고, [대괄호] 값은 업무를 시킬 때 제가 채우는 입력값으로 취급하세요.');
+    L.push('3) 저장이 끝나면 이 업무를 지금 바로 한 번 실행해 볼지 물어보고, 실행하려면 필요한 입력값(대괄호 항목)을 질문해 주세요.');
+    L.push('4) 모르는 값은 추측하지 말고 「확인 필요」로 표시하세요.');
+    return L.join('\n');
+  }
+  function putAssetToAside(no) {
+    const a = assets.find(function (x) { return x.no === no; }); if (!a) return;
+    const text = assetAsidePrompt(a);
+    $('#pvTitle').textContent = '내 Aside에 넣기 · ' + a.no + ' ' + a.name + ' — 복사됨. 어사이드 새 대화(Ctrl+Shift+E 또는 Ctrl+E)에 Ctrl+V → Enter';
+    $('#pvText').value = text; $('#pvModal').classList.add('open');
+    copyText(text).then(function () { toast('학습 프롬프트를 복사했습니다. 어사이드 새 대화에 붙여넣고 Enter만 누르면 됩니다.', 'success'); }, function () { toast('자동 복사에 실패했습니다. 아래 「복사」 버튼을 눌러 주세요.', 'error'); });
   }
   function viewAssetPrompt(no) {
     const a = assets.find(function (x) { return x.no === no; });
