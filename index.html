@@ -8101,7 +8101,7 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
   const GEO_AIS = ['Gemini', 'Claude', 'ChatGPT', 'Google AI'], GEO_TYPES = ['핵심', '올리브영', 'SKU'];
   async function biLoadGeo() {
     const g = function (gid, r, raw) { return biFetch('geo', gid, r, raw).then(function (j) { return j.values; }).catch(function () { return null; }); };
-    const rs = await Promise.all([g('236552457', 1200, true), g('1180757871', 60), g('1714515183', 120), g('284463739', 60), g('1114638577', 60), g('526923650', 200), g('1216677367', 100), g('2077715081', 40), g('81904244', 40), g('1044584902', 120), g('1817475305', 400)]);
+    const rs = await Promise.all([g('236552457', 1200, true), g('1180757871', 60), g('1714515183', 120), g('284463739', 60), g('1114638577', 60), g('526923650', 200), g('1216677367', 100), g('2077715081', 40), g('81904244', 40), g('1044584902', 1200, true), g('1817475305', 1200, true)]);
     if (!rs[0]) throw new Error('GEO 기록 탭을 읽지 못했습니다');
     const rec = rs[0].slice(1).filter(function (r) { return /^\d{4}-\d{2}-\d{2}$/.test(bnorm(r[0])); }).map(function (r) { return { d: bnorm(r[0]), t: bnorm(r[1]), kind: bnorm(r[2]), ai: bnorm(r[3]), qn: bnorm(r[4]), q: bnorm(r[5]), m: bnorm(r[6]), s: bnorm(r[7]), c: bnorm(r[8]), br: bnorm(r[9]), src: bnorm(r[10]), st: bnorm(r[11]), sec: bn(r[12]), sum: bnorm(r[13]), typ: bnorm(r[14]), sku: bnorm(r[15]) }; });
     const qs = {}; (rs[1] || []).slice(1).forEach(function (r) { if (bnorm(r[0])) qs[bnorm(r[0])] = { n: bnorm(r[0]), q: bnorm(r[1]), cat: bnorm(r[2]), day: bnorm(r[3]) }; });
