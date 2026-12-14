@@ -2441,6 +2441,81 @@ button.lf-tk{font-family:inherit;text-align:left;cursor:pointer;color:inherit}bu
 @media (max-width:980px){.lf-scs{grid-template-columns:repeat(4,1fr)}.lf-cols{grid-template-columns:1fr}.lf-mh{display:none}.lf-mr{display:block}.lf-mc{border-left:0;border-top:1px dashed #EEF0F2}.lf-mc::before{content:attr(data-label);display:block;font-size:11.5px;color:#8B9096;margin-bottom:3px}
 .lf-t,.lf-t thead,.lf-t tbody,.lf-t tr,.lf-t td{display:block;width:auto}.lf-t thead{display:none}.lf-t tr{border:1px solid #E5E8EB;border-radius:12px;padding:6px 10px;margin:8px 0}.lf-t td{border:0;padding:4px 0}.lf-t td::before{content:attr(data-label);display:block;font-size:11.5px;color:#8B9096;margin-bottom:1px}}
 @media (max-width:560px){.lf-scs{grid-template-columns:1fr 1fr}}
+
+/* ===== GEO 한눈에 보기 ===== */
+.geo-hero { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; padding: 16px 20px; margin: 10px 0 12px; }
+.geo-hero-g { text-align: center; min-width: 96px; font-size: 52px; font-weight: 800; line-height: 1; }
+.geo-hero-g small { display: block; font-size: 12px; font-weight: 600; color: #666; margin-top: 6px; }
+.geo-hero-b { flex: 1 1 320px; min-width: 0; }
+.geo-hero-t { font-weight: 800; font-size: 15px; }
+.geo-hero-w { margin-top: 4px; font-size: 13px; line-height: 1.5; color: #333; }
+.geo-hero-c { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
+.geo-hc { background: #F4F6F8; border-radius: 10px; padding: 8px 12px; min-width: 120px; flex: 1 1 120px; }
+.geo-hc small { display: block; color: #8B9096; font-size: 11px; }
+.geo-hc b { font-size: 17px; }
+.geo-hc span { display: block; font-size: 11px; color: #6B7178; margin-top: 1px; }
+.geo-hero-btn { align-self: flex-start; }
+.geo-h { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin: 6px 0 8px; }
+.geo-fsel { display: flex; gap: 8px; flex-wrap: wrap; }
+.geo-fs { font-size: 12px; color: #6B7178; display: inline-flex; align-items: center; gap: 4px; }
+.geo-fs select { font: inherit; font-size: 12.5px; border: 1px solid #DDE2E6; border-radius: 8px; padding: 4px 8px; background: #fff; }
+.bi-kpis.geo-ai5 { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 4px; }
+.geo-ai { text-align: left; font: inherit; background: #fff; border: 1px solid #E7EBEE; border-radius: 14px; padding: 12px 14px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-width: 0; transition: box-shadow .15s, border-color .15s; }
+.geo-ai:hover { border-color: #14C4A9; box-shadow: 0 4px 14px rgba(20,196,169,.14); }
+.gai-h { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.gai-h i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+.gai-n { margin-left: auto; font-size: 11px; color: #8B9096; }
+.gai-v { font-size: 26px; font-weight: 800; line-height: 1.1; }
+.gai-v small { display: block; font-size: 11px; font-weight: 500; color: #8B9096; margin-top: 2px; }
+.gai-d { font-size: 11.5px; color: #6B7178; }
+.gai-sp { display: block; width: 100%; height: 30px; }
+div.gai-sp { font-size: 11px; }
+.gai-f { display: flex; gap: 8px; flex-wrap: wrap; font-size: 11.5px; color: #5B6168; border-top: 1px solid #F0F2F4; padding-top: 6px; margin-top: 2px; }
+.geo-tri { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 12px 0; }
+.geo-tc { text-align: left; font: inherit; background: #fff; border: 1px solid #E7EBEE; border-radius: 14px; padding: 14px 16px; cursor: pointer; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.geo-tc:hover { border-color: #14C4A9; box-shadow: 0 4px 14px rgba(20,196,169,.14); }
+.geo-tc > small { color: #8B9096; font-size: 12px; font-weight: 700; }
+.geo-tv { font-size: 30px; font-weight: 800; line-height: 1.1; }
+.geo-tv em { font-style: normal; font-size: 13px; font-weight: 600; color: #6B7178; margin-left: 4px; }
+.geo-ts { font-size: 12px; color: #5B6168; line-height: 1.5; }
+.geo-chs span { margin-right: 8px; }
+.geo-more { color: #0E8F7B; font-weight: 700; }
+.geo-bar { height: 6px; background: #EEF1F3; border-radius: 4px; overflow: hidden; margin: 2px 0; }
+.geo-bar i { display: block; height: 100%; background: #14C4A9; }
+.geo-menu-h { margin: 14px 0 6px; }
+.geo-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
+.geo-mi { text-align: left; font: inherit; background: #F7F9FA; border: 1px solid #E7EBEE; border-radius: 12px; padding: 10px 12px; cursor: pointer; display: flex; flex-direction: column; gap: 2px; }
+.geo-mi:hover { background: #fff; border-color: #14C4A9; }
+.geo-mi b { font-size: 13.5px; }
+.geo-mi span { font-size: 11.5px; color: #6B7178; }
+.geo-hmt td, .geo-hmt th { text-align: center; }
+.geo-hmt td:first-child, .geo-hmt th:first-child { text-align: left; }
+.geo-hm { cursor: pointer; }
+.geo-hm b { display: block; font-size: 15px; }
+.geo-hm small { font-size: 10.5px; color: #2F3B3A !important; opacity: 1 !important; }
+.geo-dkp { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+.geo-dkp > div { background: #F4F6F8; border-radius: 10px; padding: 8px 10px; }
+.geo-dkp small { display: block; font-size: 11px; color: #8B9096; }
+.geo-dkp b { font-size: 16px; }
+.geo-msc-s { order: 3; flex: 1 1 100%; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: #1E3E3A; background: #E6F5F2; border-radius: 10px; padding: 8px 14px; margin-top: 6px; }
+.geo-msc-s b { color: #0E8F7B; }
+.geo-msc-s .bi-btn { margin-left: auto; }
+.bi-drawer.geo-wide { width: min(860px, 100%); }
+.geo-dr .bi-card { border: 0; box-shadow: none; padding: 4px 0; margin: 0 0 8px; background: transparent; }
+.geo-dr h4 { margin: 14px 0 6px; }
+@media (max-width: 1100px) { .bi-kpis.geo-ai5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .geo-tri { grid-template-columns: minmax(0, 1fr); }
+  .geo-dkp { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .bi-kpis.geo-ai5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .geo-menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .geo-hero-g { font-size: 44px; }
+  .geo-hmt td, .geo-hmt th { padding: 6px 4px; font-size: 11.5px; }
+  .geo-hm b { font-size: 13px; }
+  .geo-msc-s .bi-btn { margin-left: 0; }
+}
 </style></head>
 <body>
 <div class="announce"><a href="#quick">누가 써도 같은 품질로 &middot; 어사이드에게 <b>목적과 내용</b>만 말하세요 &middot; <b>간단 사용법</b> 보기</a></div>
@@ -4999,7 +5074,7 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
   function biLSset(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function biToday() { return ymd(new Date()); }
   function biAck() { const a = biLS('lo_bi_ack', {}), t = biToday(), o = {}; Object.keys(a).forEach(function (k) { if (a[k] === t) o[k] = t; }); return o; }
-  function biOpenDrawer(title, html) { const d = $('#biDrawer'); if (!d) return; $('#biDrawerT').textContent = title; $('#biDrawerB').innerHTML = html; d.classList.add('open'); }
+  function biOpenDrawer(title, html, wide) { const d = $('#biDrawer'); if (!d) return; $('#biDrawerT').textContent = title; $('#biDrawerB').innerHTML = html; const a = d.querySelector('.bi-drawer'); if (a) a.classList.toggle('geo-wide', !!wide); d.classList.add('open'); const b = $('#biDrawerB'); if (b) b.scrollTop = 0; d.scrollTop = 0; if (a) a.scrollTop = 0; }
   function biCloseDrawer() { const d = $('#biDrawer'); if (d) d.classList.remove('open'); }
   function biCopy(t, msg) { return copyText(t).then(function () { toast(msg || '복사했습니다.', 'success'); }); }
   function biRiskAction(t) {
@@ -8238,13 +8313,15 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
     const tisCard = '<section class="bi-card" data-st="explore"><div class="bi-ch"><h3>📝 티스토리 발행 현황 <span class="bi-ms">GEO 글 발행 기록 · ' + (tFirst ? tFirst.slice(5).replace('-', '/') + ' 시작 · ' : '') + '구글 문서 일일 목표와 별도 집계</span></h3><a class="bi-btn" href="https://' + esc(tHost) + '/" target="_blank" rel="noopener noreferrer">블로그 열기 ↗</a></div>' + (tOk.length ? '<div class="bi-kpis">' + bKpi('티스토리 누적 발행', fN(tOk.length), '건', esc(tHost)) + bKpi('오늘 티스토리 발행', fN(tToday), '건', tLast ? '마지막 발행 ' + tLast.d.slice(5).replace('-', '/') + ' ' + esc(tLast.t) : '') + bKpi('최근 7일 티스토리', fN(tWeek), '건', '하루 평균 ' + (tWeek / 7).toFixed(1) + '건') + '</div>' + stChart(days.map(function (x) { return x.slice(5).replace('-', '/'); }), [{ n: '티스토리', c: '#F97316', v: tCnt }], fN) + '<div class="bi-note">최근 14일 일별 발행 건수(상태가 「발행」인 글)입니다.</div><div class="bi-tw" style="max-height:300px;overflow:auto;margin-top:12px"><table class="bi-t"><thead><tr><th>발행일</th><th>유형</th><th>대상</th><th>제목 (링크)</th><th>상태</th><th>근거 대조</th></tr></thead><tbody>' + trows + '</tbody></table></div>' : '<div class="bi-empty">아직 시트에 기록된 티스토리 발행 글이 없습니다(발행기록 탭의 유형이 「[티스토리]」로 시작하거나 발행 주소가 tistory.com이면 여기에 모입니다).</div>') + '<div class="bi-note">티스토리 글은 자사 도메인(liveorals.com)이 아니라 tistory.com 주소이므로 S·C 판정에 직접 잡히지 않습니다. 시트의 「발행기록」 탭을 그대로 보여 주며, 발행 글의 사실 확인·표현 검수는 사람이 합니다.</div></section>';
     return '<section class="bi-card" data-st="explore"><div class="bi-ch"><h3>✍️ 발행 현황 <span class="bi-ms">GEO 글 발행 기록 · 구글 문서 · 일일 목표 ' + P.goal + '건</span></h3><a class="bi-btn" href="' + MK_GEO_URL + '?gid=1044584902" target="_blank" rel="noopener noreferrer">시트 열기 ↗</a></div><div class="bi-kpis">' + bKpi('오늘 발행', fN(today), '건', '목표 ' + P.goal + '건 중', today < P.goal ? 'bi-dn' : '') + bKpi('오늘 달성률', fP(rate, 0), '', today >= P.goal ? '목표 달성' : (P.goal - today) + '건 부족') + bKpi('최근 7일 발행', fN(wkN), '건', '하루 평균 ' + (wkN / 7).toFixed(1) + '건 (목표 ' + P.goal + ')') + bKpi('누적 발행', fN(isFinite(P.total) ? P.total : P.recs.length), '건', tp || '유형별 누적 없음') + '</div>' + stChart(days.map(function (x) { return x.slice(5).replace('-', '/'); }), [{ n: '구글 문서', c: '#14C4A9', v: cDoc }], fN) + '<div class="bi-note">최근 14일 일별 발행 건수(상태가 「발행」인 글)입니다. 일일 목표는 ' + P.goal + '건입니다.</div>' + '<div class="bi-tw" style="max-height:360px;overflow:auto;margin-top:12px"><table class="bi-t"><thead><tr><th>발행일</th><th>채널</th><th>유형</th><th>대상</th><th>제목 (링크)</th><th>상태</th><th>근거 대조</th></tr></thead><tbody>' + (rows || '<tr><td colspan="7" class="bi-ms">발행 기록이 없습니다.</td></tr>') + '</tbody></table></div>' + (bad.length ? '<div class="bi-note">보류·실패 ' + bad.length + '건이 있습니다.</div>' : '') + '<div class="bi-note">시트의 「발행기록」 탭을 그대로 보여 줍니다. 발행 글의 사실 확인·표현 검수는 사람이 합니다.</div></section>' + tisCard;
   }
-  function gdBox(d, R) {
+  function gdBox(d, R, part) {
     const days = Array.from(new Set(R.map(function (r) { return r.d; }))).sort(); if (days.length < 1) return '';
     const key = 'geod', s = rgSt(key, { preset: '전체', unit: '일' }), minD = days[0], maxD = days[days.length - 1], r = rgResolve(key, minD, maxD), bk = rgBuckets(r.from, r.to, s.unit).filter(function (b) { return R.some(function (x) { return x.d >= b.s && x.d <= b.e; }); }), lab = bk.map(function (b) { return b.l; });
     const ag = bk.map(function (b) { return geoAgg(R.filter(function (x) { return x.d >= b.s && x.d <= b.e; })); }), rt = function (a, k) { return a.n ? a[k] / a.n * 100 : NaN; };
     const rows = bk.map(function (b, i) { const a = ag[i]; return '<tr><td>' + esc(b.l) + '</td><td>' + a.n + '</td><td>' + a.m + ' <small class="bi-ms">' + (a.n ? fP(rt(a, 'm'), 0) : '-') + '</small></td><td>' + a.s + ' <small class="bi-ms">' + (a.n ? fP(rt(a, 's'), 0) : '-') + '</small></td><td>' + a.c + ' <small class="bi-ms">' + (a.n ? fP(rt(a, 'c'), 0) : '-') + '</small></td><td>' + (a.bad ? '<span class="bi-pill yel">' + a.bad + '</span>' : '-') + '</td></tr>'; }).join('');
-    return '<section class="bi-card" data-st="explore"><div class="bi-ch"><h3>📈 일별 노출 추이 <span class="bi-ms">M 언급 · S 출처 · C 인용 비율 · 위 필터 적용</span></h3></div>' + rgBar(key, minD, maxD, ['일', '주']) + lnChart(lab, [{ n: 'M 언급', c: '#14C4A9', v: ag.map(function (a) { return rt(a, 'm'); }) }, { n: 'S 출처', c: '#6C7BFF', v: ag.map(function (a) { return rt(a, 's'); }) }, { n: 'C 인용', c: '#F5A524', v: ag.map(function (a) { return rt(a, 'c'); }) }], function (v) { return fP(v, 0); }) + '<div class="bi-tw" style="max-height:340px;overflow:auto"><table class="bi-t"><thead><tr><th>' + s.unit + '</th><th>정상 측정</th><th>M 언급</th><th>S 출처</th><th>C 인용</th><th>실패</th></tr></thead><tbody>' + (rows || '<tr><td colspan="6" class="bi-ms">기록이 없습니다.</td></tr>') + '</tbody></table></div><div class="bi-note">하루 측정은 계획 34건(핵심 질문 5개 x AI 4종 + 올영 2개 x 4종 + SKU 3개 x 2종)입니다. 같은 질문도 AI 답변이 날마다 달라질 수 있어 하루 값보다 흐름을 보세요.</div></section>';
+    if (part === 'tbl') return '<div class="bi-tw"><table class="bi-t"><thead><tr><th>' + s.unit + '</th><th>정상 측정</th><th>M 언급</th><th>S 출처</th><th>C 인용</th><th>실패</th></tr></thead><tbody>' + (rows || '<tr><td colspan="6" class="bi-ms">기록이 없습니다.</td></tr>') + '</tbody></table></div><div class="bi-note">하루 측정은 계획 34건(핵심 질문 5개 x AI 4종 + 올영 2개 x 4종 + SKU 3개 x 2종)입니다. 같은 질문도 AI 답변이 날마다 달라질 수 있어 하루 값보다 흐름을 보세요.</div>';
+    return '<section class="bi-card" data-st="explore"><div class="bi-ch"><h3>📈 일별 노출 추이 <span class="bi-ms">M 언급 · S 출처 · C 인용 비율 · 위 조건 적용</span></h3><button type="button" class="bi-btn" data-geodr="daily">일별 표 ›</button></div>' + rgBar(key, minD, maxD, ['일', '주']) + lnChart(lab, [{ n: 'M 언급', c: '#14C4A9', v: ag.map(function (a) { return rt(a, 'm'); }) }, { n: 'S 출처', c: '#6C7BFF', v: ag.map(function (a) { return rt(a, 's'); }) }, { n: 'C 인용', c: '#F5A524', v: ag.map(function (a) { return rt(a, 'c'); }) }], function (v) { return fP(v, 0); }) + '<div class="bi-note">같은 질문도 AI 답변이 날마다 달라져 하루 값은 흔들립니다. 흐름을 보세요.</div></section>';
   }
+  
   function geoRefresh() { const sy = window.scrollY; Promise.resolve(biRender('bi-geo', true)).then(function () { window.scrollTo(0, sy); }); }
   function geoSt(d) { const f = BIX.geo = BIX.geo || {}; if (!f.kind) f.kind = d.rec.some(function (r) { return r.kind === '정기'; }) ? '정기' : '전체'; if (!f.typ) f.typ = '전체'; if (!f.ai) f.ai = '전체'; return f; }
   function geoRows(d) { const f = geoSt(d); return d.rec.filter(function (r) { return (f.kind === '전체' || r.kind === f.kind) && (f.typ === '전체' || r.typ === f.typ) && (f.ai === '전체' || r.ai === f.ai); }); }
@@ -8296,7 +8373,7 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
   function geoTop(rows, field, splitRe, clean, skipRe) { const c = {}; rows.filter(function (r) { return r.st === '정상'; }).forEach(function (r) { String(r[field] || '').split(splitRe).forEach(function (x) { x = clean(x); if (!x || (skipRe && skipRe.test(x))) return; c[x] = (c[x] || 0) + 1; }); }); return Object.keys(c).map(function (k) { return [k, c[k]]; }).sort(function (a, b) { return b[1] - a[1]; }); }
 
   const GEO_GR = [[70, 'A+'], [60, 'A'], [55, 'A-'], [50, 'B+'], [45, 'B'], [40, 'B-'], [35, 'C+'], [30, 'C'], [20, 'C-'], [15, 'D+'], [10, 'D'], [5, 'D-'], [0, 'F']];
-  function geoPerf(d) {
+  function geoPerf(d, part) {
     const reg = d.rec.filter(function (r) { return r.kind === '정기' && r.st === '정상'; }); if (!reg.length) return '';
     const rt = function (rows, k) { const a = geoAgg(rows); return a.n ? a[k] / a.n * 100 : NaN; };
     const M = rt(reg, 'm'), S = rt(reg, 's'), C = rt(reg, 'c'), sc = M * 0.4 + S * 0.3 + C * 0.3;
@@ -8326,13 +8403,15 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
     const trend = isFinite(mB) ? '시작 직후(' + bTxt + ') ' + fP(mB, 0) + ' → 최근(' + rTxt + ') ' + fP(mA, 0) : '';
     const dl = []; for (let x = startD; x <= tdy; x = rgAdd(x, 1)) dl.push(x); const cnt = dl.map(pc), mx = Math.max.apply(null, cnt.concat([goal]));
     const bars = '<div style="display:flex;gap:6px;align-items:flex-end;height:96px;padding:6px 2px 0;overflow-x:auto">' + dl.map(function (x, i) { return '<div style="flex:1;min-width:34px;text-align:center;font-size:11px"><div style="font-weight:700;color:#111">' + cnt[i] + '</div><div title="' + x + ' 발행 ' + cnt[i] + '건" style="margin:2px auto 0;width:70%;max-width:34px;height:' + (Math.round(cnt[i] / mx * 56) + 2) + 'px;border-radius:4px 4px 0 0;background:' + (cnt[i] >= goal ? '#14C4A9' : '#cbd5e1') + '"></div><div class="bi-ms" style="margin-top:3px">' + x.slice(5).replace('-', '/') + '</div></div>'; }).join('') + '</div>';
-    const head = '<div style="display:flex;gap:22px;align-items:center;flex-wrap:wrap;background:#f4f5f7;border-radius:16px;padding:18px 24px;margin:10px 0 14px"><div style="text-align:center;min-width:120px"><div style="font-size:12px;color:#666">AI 검색 노출 진단</div><div style="font-size:56px;font-weight:800;line-height:1.1;color:' + col + '">' + g + '</div>' + (nxt ? '<div class="bi-ms">다음 ' + nxt[1] + '까지 ' + Math.max(0.1, nxt[0] - sc).toFixed(1) + '점</div>' : '') + '</div><div style="flex:1;min-width:260px"><div style="font-weight:700;font-size:15px">종합 ' + sc.toFixed(1) + '점 <span class="bi-ms">(M 40% · S 30% · C 30%)</span></div><div style="margin-top:6px;font-size:14px;line-height:1.5;color:#333">' + esc(why) + '</div>' + (trend ? '<div style="margin-top:8px;font-size:13px;color:#0f766e;font-weight:600">📈 ' + esc(trend) + '</div>' : '') + '</div></div>';
-    const kp2 = '<div class="bi-kpis">' + bKpi('운영 기간', fN(run), '일째', startD.slice(5).replace('-', '/') + ' 시작 · 매일 측정·발행') + bKpi('누적 발행', fN(okRec.length), '건', '일일 목표 ' + goal + '건 · ' + streak + '일 연속 달성') + bKpi('누적 측정 (정기)', fN(reg.length), '건', '매일 ' + plan + '건 · AI 4종') + bKpi('브랜드 언급률', fP(M, 0), '', isFinite(mB) ? '시작 직후 ' + fP(mB, 0) + ' → 최근 ' + fP(mA, 0) : '정기 측정 기준') + '</div>';
-    return '<section class="bi-card" id="geoPerf" data-st="all"><div class="bi-ch"><h3>🏆 GEO 성과 리포트 <span class="bi-ms">' + startD.slice(5).replace('-', '/') + ' 시작 · 구글 문서 발행 + 매일 AI 4종 측정</span></h3></div>' + head + kp2
-      + (hl ? '<h4 class="rv-h" style="margin:16px 0 6px">⭐ 눈에 띄는 변화</h4><ul class="bi-ins">' + hl + '</ul>' : '')
-      + '<h4 class="rv-h" style="margin:16px 0 4px">📅 매일 발행 기록 <span class="bi-ms">초록 = 일일 목표 ' + goal + '건 달성</span></h4>' + bars
-      + (cmpRows ? '<h4 class="rv-h" style="margin:16px 0 4px">📊 시작 직후 vs 최근 <span class="bi-ms">' + bTxt + ' → ' + rTxt + '</span></h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>항목</th><th>시작 직후</th><th>최근</th><th>변화</th></tr></thead><tbody>' + cmpRows + '</tbody></table></div>' : '')
-      + '<div class="bi-note">정기 측정(테스트 제외) 기준이며, 같은 질문도 AI 답변이 날마다 달라 하루 값은 흔들립니다. 등급은 M 40%·S 30%·C 30% 가중 점수의 내부 기준입니다. 네이버 블로그는 제외했습니다.</div></section>';
+    if (part === 'detail') {
+      const kp2 = '<div class="bi-kpis">' + bKpi('운영 기간', fN(run), '일째', startD.slice(5).replace('-', '/') + ' 시작 · 매일 측정·발행') + bKpi('누적 발행', fN(okRec.length), '건', '일일 목표 ' + goal + '건 · ' + streak + '일 연속 달성') + bKpi('누적 측정 (정기)', fN(reg.length), '건', '매일 ' + plan + '건 · AI 4종') + bKpi('브랜드 언급률', fP(M, 0), '', isFinite(mB) ? '시작 직후 ' + fP(mB, 0) + ' → 최근 ' + fP(mA, 0) : '정기 측정 기준') + '</div>';
+      return kp2 + (hl ? '<h4 class="rv-h" style="margin:16px 0 6px">⭐ 눈에 띄는 변화</h4><ul class="bi-ins">' + hl + '</ul>' : '')
+        + '<h4 class="rv-h" style="margin:16px 0 4px">📅 매일 발행 기록 <span class="bi-ms">초록 = 일일 목표 ' + goal + '건 달성</span></h4>' + bars
+        + (cmpRows ? '<h4 class="rv-h" style="margin:16px 0 4px">📊 시작 직후 vs 최근 <span class="bi-ms">' + bTxt + ' → ' + rTxt + '</span></h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>항목</th><th>시작 직후</th><th>최근</th><th>변화</th></tr></thead><tbody>' + cmpRows + '</tbody></table></div>' : '')
+        + '<div class="bi-note">정기 측정(테스트 제외) 기준이며, 같은 질문도 AI 답변이 날마다 달라 하루 값은 흔들립니다. 등급은 M 40%·S 30%·C 30% 가중 점수의 내부 기준입니다. 네이버 블로그는 제외했습니다. 뮤즈 AI는 측정이 짧아 이 등급에 넣지 않았습니다.</div>';
+    }
+    const chip = function (l, v, s) { return '<div class="geo-hc"><small>' + l + '</small><b>' + v + '</b><span>' + s + '</span></div>'; };
+    return '<section class="bi-card geo-hero" id="geoPerf" data-st="all"><div class="geo-hero-g" style="color:' + col + '">' + g + '<small>종합 ' + sc.toFixed(1) + '점</small></div><div class="geo-hero-b"><div class="geo-hero-t">AI 검색 노출 진단 <span class="bi-ms">' + startD.slice(5).replace('-', '/') + ' 시작 · ' + run + '일째 · M 40% · S 30% · C 30%</span></div><div class="geo-hero-w">' + esc(why) + (nxt ? ' 다음 등급(' + nxt[1] + ')까지 ' + Math.max(0.1, nxt[0] - sc).toFixed(1) + '점.' : '') + '</div><div class="geo-hero-c">' + chip('누적 측정(정기)', fN(reg.length) + '건', '매일 ' + plan + '건 · AI 4종') + chip('누적 발행', fN(okRec.length) + '건', '목표 ' + goal + '건 · ' + streak + '일 연속') + chip('브랜드 언급 M', fP(M, 0), isFinite(mB) ? '시작 직후 ' + fP(mB, 0) + ' → 최근 ' + fP(mA, 0) : '정기 기준') + '</div></div><button type="button" class="bi-btn geo-hero-btn" data-geodr="perf">성과 리포트 상세 ›</button></section>';
   }
 
   /* ===== GEO 마케팅: 뮤즈 AI(Meta Muse) 별도 기록 탭 ===== */
@@ -8409,8 +8488,94 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
       '<div class="bi-tw"><table class="bi-t"><thead><tr><th>AI</th><th>' + fd(ds[0]) + ' (시작)</th><th>' + fd(ds[wi]) + ' (7일 전)</th><th>' + fd(ds[li]) + ' (현재)</th><th>7일 변동</th><th>시작 대비</th><th>추천 횟수</th></tr></thead><tbody>' + rowsH + muRow + '</tbody></table></div>' +
       '<div class="bi-note">Gemini·ChatGPT·Claude·Google AI는 각 AI가 추천한 브랜드를 시작일부터 그날까지 합쳐 센 누적 순위입니다(위 순위 변화와 같은 방식, 그 AI 답변만 사용). 아직 한 번도 추천하지 않은 날은 「미추천」이고 선이 끊깁니다. 초반에는 표본이 적어 크게 흔들립니다. 뮤즈는 측정이 시작된 지 얼마 안 돼 누적 순위를 못 매기므로, 뮤즈가 답한 추천 목록에서 라이브오랄스가 나온 순서를 보여 줍니다(숫자가 작을수록 앞). 두 기준은 서로 직접 비교하지 마세요.</div></section>';
   }
+
+  /* ===== GEO 한눈에 보기: AI 카드 · 요약 3칸 · 상세 서랍 ===== */
+  const GEO_AI5 = ['Gemini', 'ChatGPT', 'Claude', 'Google AI'], GEO_MU = '뮤즈 AI', GEO_MUC = '#E4572E';
+  function geoBase(d) { const f = geoSt(d); return d.rec.filter(function (r) { return (f.kind === '전체' || r.kind === f.kind) && (f.typ === '전체' || r.typ === f.typ); }); }
+  function geoPct(rows, k) { const a = geoAgg(rows); return a.n ? a[k] / a.n * 100 : NaN; }
+  function geoPc(v) { return isFinite(v) ? fP(v, 0) : '-'; }
+  function geoDays(rows) { return Object.keys(rows.filter(function (r) { return r.st === '정상'; }).reduce(function (o, r) { o[r.d] = 1; return o; }, {})).sort(); }
+  function geoSpark(vals, col) {
+    const ok = vals.filter(function (v) { return isFinite(v); }); if (ok.length < 2) return '<span class="bi-ms">추세를 그릴 기록이 부족합니다</span>';
+    const mx = Math.max.apply(null, ok), mn = Math.min.apply(null, ok), W = 120, H = 30, n = vals.length, pts = [];
+    vals.forEach(function (v, i) { if (isFinite(v)) pts.push((i / (n - 1) * W).toFixed(1) + ',' + (H - 3 - (v - mn) / Math.max(1e-9, mx - mn) * (H - 6)).toFixed(1)); });
+    return '<svg class="gai-sp" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none"><polyline fill="none" stroke="' + col + '" stroke-width="2" stroke-linejoin="round" points="' + pts.join(' ') + '"/></svg>';
+  }
+  function geoDeltaH(cur, prev) { if (!isFinite(cur) || !isFinite(prev)) return '<span class="geo-ch0">비교 불가</span>'; const v = cur - prev; if (Math.abs(v) < 0.5) return '<span class="geo-ch0">변동 없음</span>'; return v > 0 ? '<span class="geo-chu">▲ ' + v.toFixed(1) + '%p</span>' : '<span class="geo-chd">▼ ' + (-v).toFixed(1) + '%p</span>'; }
+  function geoRankChgH(a, b) { if (!a || !b) return ''; const v = a - b; return v > 0 ? ' <span class="geo-chu">▲' + v + '</span>' : v < 0 ? ' <span class="geo-chd">▼' + (-v) + '</span>' : ''; }
+  function geoRankSeries(rows) { const ok = rows.filter(function (r) { return r.st === '정상' && r.typ !== 'SKU'; }), ds = Object.keys(ok.reduce(function (o, r) { o[r.d] = 1; return o; }, {})).sort(); return ds.map(function (x) { const c = geoBrandRank(ok.filter(function (r) { return r.d <= x; })); return { d: x, cr: c.ownN ? c.ownRank : null, tot: c.brands, n: c.ownN, cl: c }; }); }
+  function geoMuCard(d) {
+    const mu = (d.mu || []), A = muAgg(mu), ok = mu.filter(function (r) { return r.st === '정상'; }), rk = ok.filter(function (r) { return r.rk.rank; }), l = rk[rk.length - 1];
+    return '<button type="button" class="geo-ai" data-geodr="ai:' + GEO_MU + '"><div class="gai-h"><i style="background:' + GEO_MUC + '"></i><b>뮤즈 AI</b><span class="gai-n">' + A.n + '건</span></div><div class="gai-v">' + (A.m.o + A.m.x ? muRate(A.m) : '-') + '<small>M 언급 · 전체 기록</small></div><div class="gai-d"><span class="geo-ch0">측정 시작 초기 · 표본 적음</span></div><div class="gai-sp"><span class="bi-ms">' + (l ? '최근 추천 순서 ' + l.rk.rank + '/' + l.rk.total : '추천 목록 순서 기록 없음') + '</span></div><div class="gai-f"><span>S ' + (A.s.o + A.s.x ? muRate(A.s) : '-') + '</span><span>C ' + (A.c.o + A.c.x ? muRate(A.c) : '-') + '</span><span>기록 ' + mu.length + '</span></div></button>';
+  }
+  function geoAiCards(d) {
+    const f = geoSt(d), base = geoBase(d), kinds = Array.from(new Set(d.rec.map(function (r) { return r.kind; }).filter(Boolean)));
+    const sel = function (lab, k, opts, cur) { return '<label class="geo-fs">' + lab + ' <select data-geosel="' + k + '">' + opts.map(function (o) { return '<option' + (o === cur ? ' selected' : '') + '>' + esc(o) + '</option>'; }).join('') + '</select></label>'; };
+    const head = '<div class="bi-h3 geo-h"><div><b>AI별 한눈에</b> <span class="bi-ms">M 언급률 · 최근 7일 · 카드를 누르면 오른쪽에 상세가 열립니다</span></div><div class="geo-fsel">' + sel('구분', 'kind', ['전체'].concat(kinds), f.kind) + sel('질문유형', 'typ', ['전체'].concat(GEO_TYPES), f.typ) + '</div></div>';
+    const cards = GEO_AI5.map(function (ai) {
+      const rows = base.filter(function (r) { return r.ai === ai; }), ds = geoDays(rows), l7 = ds.slice(-7), p7 = ds.slice(-14, -7);
+      const A7 = rows.filter(function (r) { return l7.indexOf(r.d) >= 0; }), P7 = rows.filter(function (r) { return p7.indexOf(r.d) >= 0; });
+      const m7 = geoPct(A7, 'm'), mp = p7.length >= 3 ? geoPct(P7, 'm') : NaN, sp = ds.slice(-14).map(function (x) { return geoPct(rows.filter(function (r) { return r.d === x; }), 'm'); });
+      const rs = geoRankSeries(rows), l = rs[rs.length - 1], w = rs[Math.max(0, rs.length - 8)], tot = geoAgg(rows);
+      return '<button type="button" class="geo-ai" data-geodr="ai:' + ai + '"><div class="gai-h"><i style="background:' + GEO_AI_COL[ai] + '"></i><b>' + ai + '</b><span class="gai-n">' + tot.n + '건</span></div><div class="gai-v">' + geoPc(m7) + '<small>M 언급 · 최근 7일</small></div><div class="gai-d">' + geoDeltaH(m7, mp) + ' <span>직전 7일 대비</span></div><div class="gai-sp">' + geoSpark(sp, GEO_AI_COL[ai]) + '</div><div class="gai-f"><span>S ' + geoPc(geoPct(A7, 's')) + '</span><span>C ' + geoPc(geoPct(A7, 'c')) + '</span><span>누적 ' + (l && l.cr ? l.cr + '위' : '미추천') + geoRankChgH(w && w.cr, l && l.cr) + '</span></div></button>';
+    }).join('');
+    return head + '<div class="bi-kpis geo-ai5">' + cards + geoMuCard(d) + '</div>';
+  }
+  function geoTriple(d) {
+    const base = geoBase(d), rs = geoRankSeries(base), l = rs[rs.length - 1], first = rs[0], w = rs[Math.max(0, rs.length - 8)];
+    const rank = '<button type="button" class="geo-tc" data-geodr="rank"><small>라이브오랄스 누적 순위</small><div class="geo-tv">' + (l && l.cr ? l.cr + '<em>위</em>' : '-') + '</div><div class="geo-ts">' + (l ? l.tot + '개 브랜드 중' : '') + (first && l && first.cr ? ' · 시작 대비' + (geoRankChgH(first.cr, l.cr) || ' 변동 없음') : '') + (w && l && w.cr && l.cr ? ' · 7일' + (geoRankChgH(w.cr, l.cr) || ' 변동 없음') : '') + '</div><div class="gai-sp">' + geoSpark(rs.map(function (p) { return p.cr ? -p.cr : NaN; }), '#14C4A9') + '</div><div class="geo-ts">1위 ' + esc(l && l.cl[0] ? l.cl[0][0] : '-') + ' <span class="geo-more">AI별 순위·변화 ›</span></div></button>';
+    const tdy = ymd(d.today), a = gmStats(gmAll(d), tdy), b = gmStats((d.wh || { recs: [] }).recs, tdy), goal = d.pub ? d.pub.goal : 10, tT = a.today + b.today, tW = a.wk + b.wk, tN = a.n + b.n, gT = a.by['구글 문서'].today;
+    const ch = ['구글 문서', '티스토리', '네이버 블로그'].map(function (c) { return '<span>' + c.replace(' 블로그', '') + ' <b>' + fN(a.by[c].n + b.by[c].n) + '</b></span>'; }).join('');
+    const pub = '<button type="button" class="geo-tc" data-geodr="pub"><small>글 발행 (전 채널)</small><div class="geo-tv">' + fN(tT) + '<em>건 오늘</em></div><div class="geo-ts">구글 문서 ' + gT + '/' + goal + ' · 최근 7일 ' + fN(tW) + '건 · 누적 ' + fN(tN) + '건</div><div class="geo-bar"><i style="width:' + Math.min(100, Math.round(gT / goal * 100)) + '%"></i></div><div class="geo-ts geo-chs">' + ch + '</div><div class="geo-ts"><span class="geo-more">담당자별 현황 ›</span></div></button>';
+    const dl = d.daily.filter(function (x) { return x.rec > 0; }), ld = dl[dl.length - 1], lg = d.logs[d.logs.length - 1], today = ld && ld.d === tdy, bad = ld ? ld.fail : 0;
+    const ops = '<button type="button" class="geo-tc" data-geodr="ops"><small>측정 운영</small><div class="geo-tv">' + (ld ? fN(ld.rec) + '<em>/ ' + fN(ld.plan) + '건</em>' : '-') + '</div><div class="geo-ts">' + (ld ? ld.d.slice(5).replace('-', '/') + ' 기록' + (today ? ' (오늘)' : ' · 오늘 기록 아직 없음') : '기록 없음') + ' · 실패 ' + fN(bad) + '건</div><div class="geo-ts"><span class="bi-pill ' + (bad ? 'yel' : 'grn') + '">' + esc((ld && ld.judge) || (bad ? '확인 필요' : '정상')) + '</span> ' + (lg ? '마지막 루틴 ' + esc(lg.at) : '') + '</div><div class="geo-ts"><span class="geo-more">일일 현황·루틴 기록 ›</span></div></button>';
+    return '<div class="geo-tri">' + rank + pub + ops + '</div>';
+  }
+  function geoMenu(d, R) {
+    const qn = Object.keys(R.reduce(function (o, r) { o[r.qn] = 1; return o; }, {})).length, todo = d.chk.filter(function (x) { return /미확인|미게시|미통일/.test(x.st); }).length, nm = d.sku.filter(function (s) { return s.kind === '명칭 다름'; }).length, ni = d.sku.filter(function (s) { return s.kind === '올영 미입점'; }).length, pick = d.paa.filter(function (x) { return x.pick; }).length;
+    const it = function (k, t, s) { return '<button type="button" class="geo-mi" data-geodr="' + k + '"><b>' + t + '</b><span>' + s + '</span></button>'; };
+    return '<div class="geo-menu-h"><b>상세 보기</b> <span class="bi-ms">누르면 오른쪽에 열립니다</span></div><div class="geo-menu">' + it('qres', '질문별 결과', qn + '개 질문 · AI별 답변') + it('brand', '경쟁 브랜드·인용 출처', 'AI가 추천한 브랜드 TOP') + it('rank', '순위 변화', '누적·AI별 순위') + it('daily', '일별 표', 'M·S·C 날짜별 수치') + it('exp', '노출 예상·가속 조건', '조건 ' + d.chk.length + '개 · 미완료 ' + todo) + it('sku', '제품명 점검 (SKU)', '명칭 다름 ' + nm + ' · 올영 미입점 ' + ni) + it('paa', '콘텐츠 후보', '질문 후보 ' + d.paa.length + '개 · 선정 ' + pick) + it('ops', '측정 운영 기록', '일일 현황·루틴 로그') + it('msc', 'M·S·C 기준', '기록 판정 기준') + '</div>';
+  }
+  function geoMatrix(d) {
+    const f = geoSt(d), rows0 = d.rec.filter(function (r) { return f.kind === '전체' || r.kind === f.kind; }), cols = ['핵심', '올리브영', 'SKU', '전체'], qtyp = {}; d.rec.forEach(function (r) { if (r.qn && r.typ) qtyp[r.qn] = r.typ; });
+    const cell = function (ai, ty) { let a; if (ai === GEO_MU) { const mr = (d.mu || []).filter(function (r) { return ty === '전체' || qtyp[r.qn] === ty; }); a = muAgg(mr); const k = a.m.o + a.m.x; return { n: k, p: k ? a.m.o / k * 100 : NaN, mu: 1 }; } a = geoAgg(rows0.filter(function (r) { return r.ai === ai && (ty === '전체' || r.typ === ty); })); return { n: a.n, p: a.n ? a.m / a.n * 100 : NaN }; };
+    const body = GEO_AI5.concat([GEO_MU]).map(function (ai) { return '<tr><td><b style="color:' + (GEO_AI_COL[ai] || GEO_MUC) + '">●</b> <b>' + ai + '</b></td>' + cols.map(function (ty) { const c = cell(ai, ty); const al = isFinite(c.p) ? Math.min(0.85, 0.12 + c.p / 60) : 0; return '<td class="geo-hm" data-geodr="cell:' + ai + '|' + ty + '" style="background:' + (isFinite(c.p) ? 'rgba(20,196,169,' + al.toFixed(2) + ')' : '#F3F5F7') + '"><b>' + geoPc(c.p) + '</b><small>' + c.n + '건</small></td>'; }).join('') + '</tr>'; }).join('');
+    return '<section class="bi-card"><h3>AI별 · 질문유형별 노출 <span class="bi-ms">브랜드 언급(M) 비율 · 구분 「' + esc(f.kind) + '」 · 칸을 누르면 해당 답변이 열립니다</span></h3><div class="bi-tw"><table class="bi-t geo-hmt"><thead><tr><th>AI</th>' + cols.map(function (c) { return '<th>' + ({ '핵심': '핵심 추천', '올리브영': '올영', 'SKU': '제품명', '전체': '전체' })[c] + '</th>'; }).join('') + '</tr></thead><tbody>' + body + '</tbody></table></div><div class="bi-note">진할수록 언급이 많습니다. 핵심 추천 = 브랜드명 없이 묻는 일반 추천 질문, 제품명 = 브랜드·제품명을 넣은 질문이라 높게 나오는 게 정상입니다. 뮤즈는 질문 번호로 유형을 맞췄고 표본이 아직 적습니다.</div></section>';
+  }
+  function geoInsightCard(d, ins) {
+    const n = ins.length; return '<section class="bi-card"><div class="bi-ch"><h3>💡 GEO 자동 인사이트 <span class="bi-ms">핵심 3개 · 전체 ' + n + '개</span></h3><button type="button" class="bi-btn" data-geodr="insight">전체 보기 ›</button></div><ul class="bi-ins">' + ins.slice(0, 3).map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></section>';
+  }
+  function geoRecRows(rows, n) {
+    return rows.slice().sort(function (a, b) { return (a.d + ' ' + a.t) < (b.d + ' ' + b.t) ? 1 : -1; }).slice(0, n || 12).map(function (r) { return '<tr class="bi-click" data-geoq="' + esc(r.qn) + '"><td>' + esc(r.d.slice(5) + ' ' + r.t) + '</td><td>' + esc(r.qn) + '. ' + esc(r.q.length > 30 ? r.q.slice(0, 30) + '…' : r.q) + '</td><td>' + (r.st === '정상' ? muPill(r.m) + ' ' + muPill(r.s) + ' ' + muPill(r.c) : '<span class="bi-pill yel">' + esc(r.st) + '</span>') + '</td></tr>'; }).join('');
+  }
+  function geoAiOpen(ai) {
+    const d = BIX.cur; if (ai === GEO_MU) {
+      const mu = d.mu || [], A = muAgg(mu), rows = mu.slice().reverse().slice(0, 12).map(function (r) { return '<tr class="bi-click" data-muopen="' + mu.indexOf(r) + '"><td>' + esc(r.d.slice(5) + ' ' + r.t) + '</td><td>' + esc((r.qn ? r.qn + '. ' : '') + (r.q.length > 30 ? r.q.slice(0, 30) + '…' : r.q)) + '</td><td>' + muPill(r.m) + ' ' + muPill(r.s) + ' ' + muPill(r.c) + '</td><td>' + (r.rk.rank ? r.rk.rank + '/' + r.rk.total : '-') + '</td></tr>'; }).join('');
+      return ['뮤즈 AI', '<div class="geo-dkp"><div><small>M 언급</small><b>' + muRate(A.m) + '</b></div><div><small>S 소스</small><b>' + muRate(A.s) + '</b></div><div><small>C 인용</small><b>' + muRate(A.c) + '</b></div><div><small>정상 측정</small><b>' + A.n + '건</b></div></div><div class="bi-note">측정을 시작한 지 얼마 안 돼 건수가 적습니다. 100%나 0%를 추세로 읽지 마세요. 미확인은 비율에서 뺐습니다.</div><h4>최근 기록 <span class="bi-ms">행을 누르면 추천 브랜드·뮤즈가 연 사이트·선정 기준이 열립니다</span></h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>일시</th><th>질문</th><th>M S C</th><th>순위</th></tr></thead><tbody>' + (rows || '<tr><td colspan="4" class="bi-ms">기록이 없습니다.</td></tr>') + '</tbody></table></div><div class="bi-dr-btns"><button type="button" class="bi-btn" data-geotab="mu">뮤즈 AI 탭에서 전체 보기</button></div>'];
+    }
+    const base = geoBase(d).filter(function (r) { return r.ai === ai; }), A = geoAgg(base), ds = geoDays(base).slice(-30);
+    const chart = ds.length > 1 ? lnChart(ds.map(function (x) { return x.slice(5).replace('-', '/'); }), [{ n: 'M 언급', c: '#14C4A9', v: ds.map(function (x) { return geoPct(base.filter(function (r) { return r.d === x; }), 'm'); }) }, { n: 'S 출처', c: '#6C7BFF', v: ds.map(function (x) { return geoPct(base.filter(function (r) { return r.d === x; }), 's'); }) }, { n: 'C 인용', c: '#F5A524', v: ds.map(function (x) { return geoPct(base.filter(function (r) { return r.d === x; }), 'c'); }) }], function (v) { return fP(v, 0); }) : '<div class="bi-empty">추이를 그릴 기록이 부족합니다.</div>';
+    const byTy = GEO_TYPES.map(function (ty) { const a = geoAgg(base.filter(function (r) { return r.typ === ty; })); return '<tr><td><b>' + ty + '</b></td><td>' + a.n + '</td><td>' + geoCell({ n: a.n, m: a.m }) + '</td><td>' + geoCell({ n: a.n, m: a.s }) + '</td><td>' + geoCell({ n: a.n, m: a.c }) + '</td></tr>'; }).join('');
+    const br = geoBrandRank(base.filter(function (r) { return r.typ !== 'SKU' && r.st === '정상'; })), top = br.slice(0, 8), brR = top.map(function (x, i) { return '<tr' + (x[2] ? ' class="geo-own-tr"' : '') + '><td>' + (i + 1) + '</td><td><b>' + esc(x[0]) + '</b>' + (x[2] ? ' <em class="geo-me">자사</em>' : '') + '</td><td>' + x[1] + '회</td></tr>'; }).join('') + (br.ownRank > 8 ? '<tr class="geo-own-tr"><td>' + br.ownRank + '</td><td><b>라이브오랄스</b> <em class="geo-me">자사</em></td><td>' + br.ownN + '회</td></tr>' : '');
+    return [ai + ' · 상세', '<div class="geo-dkp"><div><small>정상 측정</small><b>' + A.n + '건</b></div><div><small>M 언급</small><b>' + geoPc(geoPct(base, 'm')) + '</b></div><div><small>S 소스</small><b>' + geoPc(geoPct(base, 's')) + '</b></div><div><small>C 인용</small><b>' + geoPc(geoPct(base, 'c')) + '</b></div></div><h4>일별 추이 <span class="bi-ms">최근 30일 측정일</span></h4>' + chart + '<h4>질문유형별</h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>유형</th><th>정상</th><th>M</th><th>S</th><th>C</th></tr></thead><tbody>' + byTy + '</tbody></table></div><h4>이 AI가 추천한 브랜드 TOP <span class="bi-ms">핵심·올영 질문 · 순위는 추천 횟수 기준</span></h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>#</th><th>브랜드</th><th>추천</th></tr></thead><tbody>' + brR + '</tbody></table></div><h4>최근 답변 <span class="bi-ms">행을 누르면 질문별 기록이 열립니다</span></h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>일시</th><th>질문</th><th>M S C</th></tr></thead><tbody>' + geoRecRows(base, 12) + '</tbody></table></div>'];
+  }
+  function geoCellOpen(ai, ty) {
+    const d = BIX.cur, f = geoSt(d), qtyp = {}; d.rec.forEach(function (r) { if (r.qn && r.typ) qtyp[r.qn] = r.typ; });
+    if (ai === GEO_MU) { const mr = (d.mu || []).filter(function (r) { return ty === '전체' || qtyp[r.qn] === ty; }); return [ai + ' · ' + ty, '<div class="bi-tw"><table class="bi-t"><thead><tr><th>일시</th><th>질문</th><th>M S C</th><th>순위</th></tr></thead><tbody>' + (mr.slice().reverse().map(function (r) { return '<tr class="bi-click" data-muopen="' + (d.mu || []).indexOf(r) + '"><td>' + esc(r.d.slice(5) + ' ' + r.t) + '</td><td>' + esc((r.qn ? r.qn + '. ' : '') + (r.q.length > 30 ? r.q.slice(0, 30) + '…' : r.q)) + '</td><td>' + muPill(r.m) + ' ' + muPill(r.s) + ' ' + muPill(r.c) + '</td><td>' + (r.rk.rank ? r.rk.rank + '/' + r.rk.total : '-') + '</td></tr>'; }).join('') || '<tr><td colspan="4" class="bi-ms">기록이 없습니다.</td></tr>') + '</tbody></table></div>']; }
+    const rows = d.rec.filter(function (r) { return r.ai === ai && (f.kind === '전체' || r.kind === f.kind) && (ty === '전체' || r.typ === ty); });
+    return [ai + ' · ' + ty + ' (' + f.kind + ')', '<div class="geo-dkp"><div><small>정상 측정</small><b>' + geoAgg(rows).n + '건</b></div><div><small>M 언급</small><b>' + geoPc(geoPct(rows, 'm')) + '</b></div><div><small>S 소스</small><b>' + geoPc(geoPct(rows, 's')) + '</b></div><div><small>C 인용</small><b>' + geoPc(geoPct(rows, 'c')) + '</b></div></div><h4>최근 답변 30건 <span class="bi-ms">행을 누르면 그 질문의 AI별 기록이 열립니다</span></h4><div class="bi-tw"><table class="bi-t"><thead><tr><th>일시</th><th>질문</th><th>M S C</th></tr></thead><tbody>' + (geoRecRows(rows, 30) || '<tr><td colspan="3" class="bi-ms">기록이 없습니다.</td></tr>') + '</tbody></table></div>'];
+  }
+  function geoDr(key) {
+    const d = BIX.cur; if (!d || !d.rec) return; BIX.geoDrKey = key; let t = '', h = '', one = false; const X = BIX.geoDrX || {};
+    if (key.indexOf('ai:') === 0) { const r = geoAiOpen(key.slice(3)); t = r[0]; h = r[1]; }
+    else if (key.indexOf('cell:') === 0) { const p = key.slice(5).split('|'), r = geoCellOpen(p[0], p[1]); t = r[0]; h = r[1]; }
+    else if (X[key]) { t = X[key][0]; h = X[key][1](); one = false; }
+    else return;
+    const wide = !(key.indexOf('ai:') === 0 || key.indexOf('cell:') === 0 || key === 'msc');
+    biOpenDrawer(t, '<div class="geo-dr' + (one ? ' one' : '') + '">' + h + '</div>', wide);
+  }
   function biViewGeo(d) {
-    const f = geoSt(d), R = geoRows(d), A = geoAgg(R), kinds = Array.from(new Set(d.rec.map(function (r) { return r.kind; }).filter(Boolean)));
+    const f = geoSt(d); f.ai = '전체'; const R = geoRows(d), A = geoAgg(R), kinds = Array.from(new Set(d.rec.map(function (r) { return r.kind; }).filter(Boolean)));
     const chip = function (k, v, on) { return '<button type="button" class="bi-chip' + (on ? ' on' : '') + '" data-geof="' + k + '" data-v="' + esc(v) + '">' + esc(v) + '</button>'; };
     const bar = '<div class="bi-bar2"><span class="bi-bl">구분</span>' + ['전체'].concat(kinds).map(function (x) { return chip('kind', x, f.kind === x); }).join('') + '<span class="bi-bl">질문유형</span>' + ['전체'].concat(GEO_TYPES).map(function (x) { return chip('typ', x, f.typ === x); }).join('') + '<span class="bi-bl">AI</span>' + ['전체'].concat(GEO_AIS).map(function (x) { return chip('ai', x, f.ai === x); }).join('') + '</div>';
     const last = d.rec.length ? d.rec.map(function (x) { return x.d; }).sort().slice(-1)[0] : '';
@@ -8434,7 +8599,8 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
     const SEC = {
       insight: '<section class="bi-card"><h3>💡 GEO 자동 인사이트</h3><ul class="bi-ins">' + ins.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul></section>',
       aiTy: '<div class="bi-grid2"><section class="bi-card"><h3>AI별 노출 <span class="bi-ms">M 언급 · S 출처 · C 링크 인용</span></h3><div class="bi-tw"><table class="bi-t"><thead><tr><th>AI</th><th>정상</th><th>M</th><th>S</th><th>C</th><th>실패</th></tr></thead><tbody>' + byAi + muAiRow(d) + '</tbody></table></div></section><section class="bi-card"><h3>질문유형별 노출</h3><div class="bi-tw"><table class="bi-t"><thead><tr><th>유형</th><th>정상</th><th>M</th><th>S</th><th>C</th></tr></thead><tbody>' + byTy + '</tbody></table></div><div class="bi-note">핵심 = 일반 추천 질문(브랜드명 없음), 올리브영 = 올영 키워드 질문, SKU = 제품명을 직접 묻는 인지형 질문.</div></section></div>',
-      brand: '<div class="bi-grid2"><section class="bi-card"><h3>AI가 추천한 브랜드 TOP <span class="bi-ms">핵심·올리브영 질문 답변 기준</span></h3>' + geoBrandBars(brs) + '<div class="bi-note">순위는 AI 답변이 추천한 횟수 기준입니다(자사는 라이브오랄스와 제품명 언급을 한 답변당 1회로 합산). 경쟁 현황을 보기 위한 내부 참고 자료이며, 광고·상세페이지 문구에는 타사 브랜드명을 쓰지 않습니다.</div></section><section class="bi-card"><h3>답변에 인용된 출처 TOP <span class="bi-ms">도메인</span></h3>' + (srcs.length ? bH(srcs.map(function (x) { return { l: x[0], v: x[1] }; }), fN, '#14C4A9') : '<div class="bi-empty">값이 없습니다.</div>') + '<div class="bi-note">우리 도메인: ' + esc(d.dom || '시트 안내 탭 참고') + '</div></section></div>' + geoRankTrend(R.filter(function (r) { return r.typ !== 'SKU'; })) + geoAiRankCard(d),
+      brand: '<div class="bi-grid2"><section class="bi-card"><h3>AI가 추천한 브랜드 TOP <span class="bi-ms">핵심·올리브영 질문 답변 기준</span></h3>' + geoBrandBars(brs) + '<div class="bi-note">순위는 AI 답변이 추천한 횟수 기준입니다(자사는 라이브오랄스와 제품명 언급을 한 답변당 1회로 합산). 경쟁 현황을 보기 위한 내부 참고 자료이며, 광고·상세페이지 문구에는 타사 브랜드명을 쓰지 않습니다.</div></section><section class="bi-card"><h3>답변에 인용된 출처 TOP <span class="bi-ms">도메인</span></h3>' + (srcs.length ? bH(srcs.map(function (x) { return { l: x[0], v: x[1] }; }), fN, '#14C4A9') : '<div class="bi-empty">값이 없습니다.</div>') + '<div class="bi-note">우리 도메인: ' + esc(d.dom || '시트 안내 탭 참고') + '</div></section></div>',
+      rank: geoRankTrend(R.filter(function (r) { return r.typ !== 'SKU'; })) + geoAiRankCard(d),
       qres: '<section class="bi-card"><h3>질문별 결과 <span class="bi-ms">행을 누르면 AI별 답변 기록</span></h3><div class="bi-tw" style="max-height:420px;overflow:auto"><table class="bi-t"><thead><tr><th>번호</th><th>질문</th><th>유형</th><th>정상</th><th>M</th><th>S</th><th>C</th></tr></thead><tbody>' + (qrows || '<tr><td colspan="7" class="bi-ms">조건에 맞는 기록이 없습니다.</td></tr>') + '</tbody></table></div></section>',
       exp: '<section class="bi-card"><div class="bi-ch"><h3>노출 예상 시점 <span class="bi-ms">AI TF 가정 · 시장 데이터가 아닙니다</span></h3></div><div class="bi-tw"><table class="bi-t"><thead><tr><th>목표</th><th>낙관</th><th>기준</th><th>보수</th><th>실측 첫 달성</th><th>현재 판정</th></tr></thead><tbody>' + (exp || '<tr><td colspan="6" class="bi-ms">값을 읽지 못했습니다.</td></tr>') + '</tbody></table></div><div class="bi-note">예상일은 시트의 가정값이며 측정 기록으로 매주 갱신됩니다. 이 화면은 값을 바꾸지 않습니다.</div></section>',
       chk: '<section class="bi-card"><h3>노출을 앞당기는 조건 체크 <span class="bi-ms">시트의 상태 칸</span></h3><div class="bi-tw"><table class="bi-t"><thead><tr><th>조건</th><th>상태</th><th>이유</th></tr></thead><tbody>' + (chk || '<tr><td colspan="3" class="bi-ms">값을 읽지 못했습니다.</td></tr>') + '</tbody></table></div></section>',
@@ -8444,13 +8610,26 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
       logs: '<section class="bi-card"><h3>루틴 실행 기록 <span class="bi-ms">최근 5회</span></h3><div class="bi-tw"><table class="bi-t"><thead><tr><th>실행일시</th><th>구분</th><th>계획/시도</th><th>정상/실패</th><th>결과</th><th>비고</th></tr></thead><tbody>' + (logs || '<tr><td colspan="6" class="bi-ms">기록이 없습니다.</td></tr>') + '</tbody></table></div><div class="bi-note">측정은 어사이드 루틴이 평일에 Gemini·Claude·ChatGPT·Google AI 모드에 같은 질문을 입력해 기록합니다. 로그인·캡차는 풀지 않고 사유만 남깁니다.</div></section>'
     };
     const tab = BIX.geoTab = BIX.geoTab || 'all', acc = function (key, title, sub, inner, one) { const open = (BIX.geoAcc || {})[key]; return '<details class="geo-acc' + (one ? ' one' : '') + '" data-geoacc="' + key + '"' + (open ? ' open' : '') + '><summary><b>' + title + '</b><span>' + sub + '</span></summary><div class="geo-accb">' + inner + '</div></details>'; };
-    const tabs = '<div class="geo-tabs" role="tablist">' + [['all', '총 지표'], ['sm', '최성민 과장'], ['wh', '원현호 사원'], ['mu', '뮤즈 AI']].map(function (t) { return '<button type="button" role="tab" class="geo-tab' + (tab === t[0] ? ' on' : '') + '" data-geotab="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '<small class="bi-ms">탭을 바꾸면 담당자별 발행 현황을 볼 수 있고, 아래 접힌 항목을 누르면 상세가 열립니다</small></div>';
+    const tabs = '<div class="geo-tabs" role="tablist">' + [['all', '총 지표'], ['mu', '뮤즈 AI'], ['sm', '최성민 과장'], ['wh', '원현호 사원']].map(function (t) { return '<button type="button" role="tab" class="geo-tab' + (tab === t[0] ? ' on' : '') + '" data-geotab="' + t[0] + '">' + t[1] + '</button>'; }).join('') + '</div>';
     if (tab === 'mu') return muView(d, tabs);
-    if (tab === 'sm') return tabs + '<div data-st="explore">' + gmBox(d) + acc('paa', '주간 콘텐츠 후보', '구글 자동완성 질문 후보 ' + d.paa.length + '개 · 선정 ' + paaPick.length + '개', SEC.paa, true) + '</div>' + SEC.insight;
+    if (tab === 'sm') return tabs + '<div data-st="explore">' + gmBox(d) + acc('paa', '주간 콘텐츠 후보', '구글 자동완성 질문 후보 ' + d.paa.length + '개 · 선정 ' + paaPick.length + '개', SEC.paa, true) + '</div>';
     if (tab === 'wh') return tabs + '<div data-st="explore">' + ghBox(d) + '</div>';
-    const accs = acc('qres', '질문별 결과', '행을 누르면 AI별 답변 기록 · ' + Object.keys(qMap).length + '개 질문', SEC.qres, true) + acc('brand', 'AI 추천 브랜드·인용 출처 TOP', '경쟁 현황 참고(내부용)', SEC.brand) + acc('exp', '노출 예상 시점·가속 조건', 'AI TF 가정값 · 조건 ' + d.chk.length + '개', SEC.exp + SEC.chk) + acc('sku', '제품명 점검 (SKU)', '명칭 다름 ' + (skuK['명칭 다름'] || 0) + ' · 올영 미입점 ' + (skuK['올영 미입점'] || 0) + ' · 전체 ' + d.sku.length + '개', SEC.sku, true) + acc('ops', '측정 운영 기록', '일일 현황 · 루틴 실행 기록', SEC.daily + SEC.logs);
-    return tabs + geoPerf(d) + kp + warn + '<div data-st="explore">' + gsBox(d) + '</div>' + bar + gdBox(d, R) + SEC.aiTy + SEC.insight + '<div data-st="explore">' + accs + '</div>';
-
+    const wk = function (t, h, w) { return [t, function () { return h; }, w]; };
+    BIX.geoDrX = {
+      rank: ['순위 변화', function () { return SEC.rank; }],
+      qres: ['질문별 결과', function () { return SEC.qres; }],
+      brand: ['AI 추천 브랜드·인용 출처', function () { return SEC.brand; }],
+      daily: ['일별 노출 표', function () { return gdBox(d, R, 'tbl'); }],
+      exp: ['노출 예상 시점·가속 조건', function () { return SEC.exp + SEC.chk; }],
+      sku: ['제품명 점검 (SKU)', function () { return SEC.sku; }],
+      paa: ['콘텐츠 후보', function () { return SEC.paa; }],
+      ops: ['측정 운영 기록', function () { return SEC.daily + SEC.logs; }],
+      insight: ['GEO 자동 인사이트 전체', function () { return '<ul class="bi-ins">' + ins.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>'; }],
+      perf: ['GEO 성과 리포트', function () { return geoPerf(d, 'detail'); }],
+      pub: ['담당자별 발행 현황', function () { return gsBox(d); }],
+      msc: ['기록 기준 M · S · C', function () { return '<dl class="bi-dl"><dt>M 언급 (Mention)</dt><dd>답변 문장에 우리 브랜드·제품명이 나왔는가, 몇 번째로 나왔는가</dd><dt>S 소스 (Source)</dt><dd>AI가 참고한 출처 목록에 우리 사이트(liveorals.com)가 있는가</dd><dt>C 인용 (Citation)</dt><dd>답변 끝에 우리 사이트로 가는 클릭 가능한 링크가 붙었는가</dd><dt>종합 점수</dt><dd>M 40% + S 30% + C 30%</dd><dt>등급 기준</dt><dd>' + GEO_GR.map(function (x) { return esc(x[1]) + ' ' + x[0] + '점 이상'; }).join(' · ') + '</dd><dt>제외</dt><dd>테스트 기록, 실패·거절 기록(비율 계산에서 뺌), 계정 오염 가능 뮤즈 기록</dd></dl>'; }]
+    };
+    return tabs + geoPerf(d) + geoAiCards(d) + warn + '<div data-st="explore">' + geoTriple(d) + gdBox(d, R) + geoMatrix(d) + geoMenu(d, R) + '</div>' + geoInsightCard(d, ins);
   }
   function geoInsights(d, R, A, brs, srcs) {
     const ins = [], core = geoAgg(R.filter(function (r) { return r.typ === '핵심'; })), oy = geoAgg(R.filter(function (r) { return r.typ === '올리브영'; })), sku = geoAgg(R.filter(function (r) { return r.typ === 'SKU'; })), f = geoSt(d);
@@ -8493,6 +8672,19 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
   BI_ACTS['bi-geo'] = biActsGeo;
   BI_STAGE_RULES['bi-geo'] = [[/GEO 성과 리포트/, 'all'], [/실무 액션/, 'action'], [/자동 인사이트|AI별 노출|질문유형별|노출 예상/, 'insight']];
   function bindGeo(app) {
+    if (!window.__geoDrBound) {
+      window.__geoDrBound = 1;
+      document.addEventListener('click', function (e) {
+        const t = e.target; if (!t || !t.closest) return; let x;
+        if ((x = t.closest('[data-geodr]'))) { e.preventDefault(); geoDr(x.dataset.geodr); return; }
+        if (!t.closest('#biDrawer')) return;
+        if ((x = t.closest('[data-geoq]'))) { geoQOpen(x.dataset.geoq); return; }
+        if ((x = t.closest('[data-muopen]'))) { muOpen(+x.dataset.muopen); return; }
+        if ((x = t.closest('[data-geotab]'))) { BIX.geoTab = x.dataset.geotab; biCloseDrawer(); window.scrollTo(0, 0); geoRefresh(); return; }
+        if ((x = t.closest('[data-geof="sku"]'))) { BIX.geoSku = x.dataset.v; const k = BIX.geoDrKey; Promise.resolve(biRender(BIX.page, true)).then(function () { if (k) geoDr(k); }); return; }
+      });
+    }
+    app.addEventListener('change', function (e) { const s = e.target; if (s && s.dataset && s.dataset.geosel) { (BIX.geo = BIX.geo || {})[s.dataset.geosel] = s.value; const sy = window.scrollY; Promise.resolve(biRender(BIX.page, true)).then(function () { window.scrollTo(0, sy); }); } });
     app.addEventListener('toggle', function (e) { const el = e.target; if (el && el.dataset && el.dataset.geoacc) { (BIX.geoAcc = BIX.geoAcc || {})[el.dataset.geoacc] = el.open; } }, true);
     app.addEventListener('click', function (e) {
       const t = e.target; let x; if (!t.closest) return;
@@ -8971,7 +9163,7 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
     'bi-pdmk': { t: '시장·소싱 자료', s: '상품개발팀 · 베스트셀러 크롤링 DB, 불만 리뷰 분석, 어린이 신규 아이디어, 다이소 시장 요약, 검색량 신호, 소싱·시장조사 시트 모음. 소싱 시트는 연락처·단가가 있어 링크만 둡니다.', k: 'pdaiso' },
     'bi-gb': { t: '공동구매', s: '마케팅팀·영업팀 공유 일정(구글 캘린더)과 FLOW 공동구매 티켓 기준 셀러별 진행 단계, 개인/업체(벤더) 구분, 정산 진행 단계를 한 화면에서 봅니다.' },
     'bi-blog': { t: '블로그 모니터링', s: '마케팅팀 · 네이버 블로그에 올라오는 라이브오랄스 언급 글을 날짜·블로그·제품별로 보고, 새 글을 팀에 공유합니다.' },
-    'bi-geo': { t: 'GEO 마케팅', s: '마케팅팀 · AI 검색(Gemini·Claude·ChatGPT·Google AI) 답변에 라이브오랄스가 언급·인용되는지 매일 측정한 결과와 GEO 글 발행 현황(일일 목표), 일별 노출 추이, 노출 예상 시점, 상품명 점검을 봅니다.', k: 'geo' },
+    'bi-geo': { t: 'GEO 마케팅', s: '마케팅팀 · AI 검색(Gemini·ChatGPT·Claude·Google AI·뮤즈)에서 라이브오랄스가 얼마나 언급·인용되는지와 글 발행 현황을 한 화면에 요약합니다. 카드와 버튼을 누르면 오른쪽에 상세가 열립니다.', k: 'geo' },
     'bi-search': { t: '키워드 검색량', s: '고객·시장 · 자사와 경쟁 브랜드, 제품, 카테고리 키워드의 네이버 일별 검색량을 기간을 골라 비교합니다.' },
     'bi-social': { t: '경쟁사 소셜', s: '고객·시장 · 자사와 경쟁사의 인스타 팔로워, 카카오 채널 친구, 유튜브 구독자 추이를 봅니다.' },
     'bi-blogc': { t: '발행량·경쟁사 글', s: '블로그 모니터링 · 브랜드 키워드의 블로그·카페 발행량을 자사와 경쟁사로 비교하고, 경쟁사 글과 반응을 찾아 봅니다.' },
@@ -8995,7 +9187,7 @@ const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxyn1RzdEJZhxQkm
   }
   function biFrame(pg, inner, stamp) {
     const m = BI_PAGES[pg], src = m.k ? BI_SRC[m.k] : null;
-    return '<div class="bi-head' + (pg === 'bi-geo' ? ' geo' : '') + '"><div><h1>' + esc(m.t) + '</h1><p>' + esc(m.s) + '</p></div>' + (pg === 'bi-geo' ? GEO_MSC : '') + '<div class="bi-ha">' + (pg === 'bi' ? '<span class="bi-date">' + esc(biDateKo(new Date())) + '</span><button type="button" class="bi-exp x" data-biexp="xlsx">EXCEL</button><button type="button" class="bi-exp p" data-biexp="pdf">PDF</button><button type="button" class="bi-exp t" data-biexp="ppt">PPT</button>' : '') + (src ? '<a class="bi-btn" href="' + esc(src.u) + '" target="_blank" rel="noopener noreferrer">원본 시트 ↗</a>' : '') + '<button type="button" class="bi-btn" data-birefresh="1">새로고침</button></div></div>' + biGroupSw(pg) + (src ? '<div class="bi-src">시트: ' + esc(src.t) + (stamp ? ' · 읽은 시각 ' + esc(stamp) : '') + '</div><div class="bi-views"><button type="button" class="bi-vt' + (BIX.view[pg] === 'tabs' ? '' : ' on') + '" data-biview="sum">요약</button><button type="button" class="bi-vt' + (BIX.view[pg] === 'tabs' ? ' on' : '') + '" data-biview="tabs">전체 탭 보기</button></div>' : '') + (BIX.view[pg] === 'tabs' ? '' : biStageNav(pg)) + '<div id="biBody">' + inner + '</div>';
+    return '<div class="bi-head' + (pg === 'bi-geo' ? ' geo' : '') + '"><div><h1>' + esc(m.t) + '</h1><p>' + esc(m.s) + '</p></div>' + (pg === 'bi-geo' ? '<div class="geo-msc-s"><span><b>M</b> 브랜드 언급</span><span><b>S</b> 출처 목록</span><span><b>C</b> 링크 인용</span><button type="button" class="bi-btn" data-geodr="msc">기록 기준 ›</button></div>' : '') + '<div class="bi-ha">' + (pg === 'bi' ? '<span class="bi-date">' + esc(biDateKo(new Date())) + '</span><button type="button" class="bi-exp x" data-biexp="xlsx">EXCEL</button><button type="button" class="bi-exp p" data-biexp="pdf">PDF</button><button type="button" class="bi-exp t" data-biexp="ppt">PPT</button>' : '') + (src ? '<a class="bi-btn" href="' + esc(src.u) + '" target="_blank" rel="noopener noreferrer">원본 시트 ↗</a>' : '') + '<button type="button" class="bi-btn" data-birefresh="1">새로고침</button></div></div>' + biGroupSw(pg) + (src ? '<div class="bi-src">시트: ' + esc(src.t) + (stamp ? ' · 읽은 시각 ' + esc(stamp) : '') + '</div><div class="bi-views"><button type="button" class="bi-vt' + (BIX.view[pg] === 'tabs' ? '' : ' on') + '" data-biview="sum">요약</button><button type="button" class="bi-vt' + (BIX.view[pg] === 'tabs' ? ' on' : '') + '" data-biview="tabs">전체 탭 보기</button></div>' : '') + (BIX.view[pg] === 'tabs' ? '' : biStageNav(pg)) + '<div id="biBody">' + inner + '</div>';
   }
   async function biRender(pg, quiet) {
     const el = $('#biMain'); if (!el) return; BIX.page = pg; const m = BI_PAGES[pg]; if (!m) return;
